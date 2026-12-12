@@ -18,5 +18,9 @@
   "bugs": {
     "url": "https://github.com/AngwiLore123/weeks-node-express/issues"
   },
-  "homepage": "https://github.com/AngwiLore123/weeks-node-express#readme"
+  "homepage": "https://github.com/AngwiLore123/weeks-node-express#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
 }
